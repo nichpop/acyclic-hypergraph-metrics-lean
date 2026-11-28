@@ -1,0 +1,183 @@
+import ThesisFormalization.GeneralGraphDistortion
+import ThesisFormalization.ContextualGeometry
+import ThesisFormalization.DistortionDefinitions
+import ThesisFormalization.TreeEmbeddingPotentials
+import ThesisFormalization.MonotonePathColors
+import ThesisFormalization.TreeHilbertEmbedding
+import ThesisFormalization.TreeEmbeddingLipschitz
+import ThesisFormalization.TreeHilbertUpperBound
+import ThesisFormalization.BinaryTreeHilbertLowerBound
+import ThesisFormalization.BernoulliSubsetEmbeddings
+import ThesisFormalization.MultiscaleSubsetEmbeddings
+import ThesisFormalization.BourgainSeparation
+import ThesisFormalization.PoincareDistortionLower
+
+/-! Human-readable audit supplement. The complete declaration audit is CheckProject.lean. -/
+
+#print axioms Thesis.acyclicLineGraph_characterization
+#print axioms Thesis.ordinaryLineCharacterization_empty
+#print axioms Thesis.isAlphaAcyclic_iff_exists_joinTree
+#print axioms Thesis.isAlphaAcyclic_empty
+#print axioms Thesis.no_joinTree_of_edges_empty
+#print axioms Thesis.empty_sLineGraph_characterization
+#print axioms Thesis.sLineGraph_characterization_of_input
+#print axioms Thesis.acyclicLineDistortion_main
+#print axioms Thesis.graphRealizationIso
+#print axioms Thesis.graphRealization_nativeIso
+#print axioms Thesis.exists_nativeMetric_isometry
+#print axioms Thesis.trace_isJoinSubtree
+#print axioms Thesis.trace_unique_component
+#print axioms Thesis.joinComponent_isSpanningTree
+#print axioms Thesis.joinStretch_eq_traceDiameter
+#print axioms Thesis.nativeMetric_join_bounds
+#print axioms Thesis.exists_forcedJoinPath
+#print axioms Thesis.exists_forcedJoinPath_largeStretch
+#print axioms Thesis.sLineGraph_characterization
+#print axioms Thesis.nativeComponent_exists_treeSpanner
+#print axioms Thesis.layer_component_common_predecessor
+#print axioms Thesis.IsDuallyChordal.exists_fourSpanningTree
+#print axioms Thesis.duallyChordalSpannerInput
+#print axioms Thesis.finiteHilbertVector_dist_sq
+#print axioms Thesis.euclideanDistortion_le_of_coordinate_energies
+#print axioms Thesis.treePotentialCoordinates_norm_lower_of_length_le
+#print axioms Thesis.truncatedLengthSum_terminal_increment
+#print axioms Thesis.tailHarmonicSum_le_log
+#print axioms Thesis.RankedRoot.lightDepth_le_log
+#print axioms Thesis.RankedRoot.pathColor_interval
+#print axioms Thesis.RankedRoot.root_path_color_card_le
+#print axioms Thesis.finite_tree_monotone_decomposition
+#print axioms Thesis.RankedRoot.dist_eq_colorLength_sum
+#print axioms Thesis.RankedRoot.common_head_colorEdges_eq
+#print axioms Thesis.ordered_tail_energy_lower
+#print axioms Thesis.fork_distance_sq_le_energy
+#print axioms Thesis.RankedRoot.colorPotential_half_lower
+#print axioms Thesis.RankedRoot.treeHilbertEmbedding_noncontractive
+#print axioms Thesis.finite_tree_noncontractive_hilbert_embedding
+#print axioms Thesis.ordered_harmonic_sum_le_log
+#print axioms Thesis.RankedRoot.colorPotential_parent_increment
+#print axioms Thesis.RankedRoot.active_harmonic_bound
+#print axioms Thesis.RankedRoot.coordinateEnergy_parent_le
+#print axioms Thesis.RankedRoot.treeHilbertEmbedding_dist_le
+#print axioms Thesis.finite_tree_hilbert_embedding_segment_bounds
+#print axioms Thesis.finite_tree_distortion_le_segment_bound
+#print axioms Thesis.treeEmbeddingLipschitzBound_log_le
+#print axioms Thesis.treeHilbertBound
+#print axioms Thesis.treeHilbertEmbeddingInput
+#print axioms Thesis.finite_tree_distortion_upper
+#print axioms Thesis.duallyChordal_distortion_uniform_upper
+#print axioms Thesis.nativeComponent_distortion_uniform_upper
+#print axioms Thesis.worstCaseDistortion_uniform_upper
+#print axioms Thesis.secondDifference_parallelogram
+#print axioms Thesis.dyadic_path_energy_le
+#print axioms Thesis.binary_fork_dist_lower
+#print axioms Thesis.fork_average_energy_lower
+#print axioms Thesis.binary_tree_scale_constraint
+#print axioms Thesis.binaryTree_distortion_depth_lower
+#print axioms Thesis.binaryTreeHilbertLowerBoundInput
+#print axioms Thesis.paddedTree_distortion_lower
+#print axioms Thesis.paddedTree_distortion_uniform_lower
+#print axioms Thesis.worstCaseDistortion_uniform_lower
+#print axioms Thesis.worstCaseDistortion_uniform_bounds
+#print axioms Thesis.acyclicLineDistortion_isTheta
+#print axioms Thesis.subsetDistance_abs_sub_le
+#print axioms Thesis.weightedSubsetEmbedding_dist_sq
+#print axioms Thesis.weightedSubsetEmbedding_dist_le
+#print axioms Thesis.weightedSubsetEmbedding_event_lower
+#print axioms Thesis.sum_bernoulliSubsetWeight
+#print axioms Thesis.sum_bernoulli_avoids
+#print axioms Thesis.sum_bernoulli_hit_avoid
+#print axioms Thesis.bernoulliSubsetEmbedding_dist_le
+#print axioms Thesis.bernoulliSubsetEmbedding_hit_avoid_lower
+#print axioms Thesis.multiscaleSubsetEmbedding_dist_sq
+#print axioms Thesis.multiscaleSubsetEmbedding_dist_le
+#print axioms Thesis.multiscaleSubsetEmbedding_gap_sum_lower
+#print axioms Thesis.quantileRadius_open_card_lt
+#print axioms Thesis.pairQuantileRadius_terminal
+#print axioms Thesis.separationProbability_mass_lower
+#print axioms Thesis.bourgainScale_gap_energy
+#print axioms Thesis.pairQuantileRadius_gap_sum
+#print axioms Thesis.bourgainEmbedding_dist_le
+#print axioms Thesis.bourgainEmbedding_dist_sq_lower
+#print axioms Thesis.bourgainEmbedding_distortionBounds
+#print axioms Thesis.finite_metric_distortion_le_dyadic
+#print axioms Thesis.bourgain_scale_count_log_le
+#print axioms Thesis.finite_metric_distortion_log_upper
+#print axioms Thesis.connected_graph_distortion_log_upper
+#print axioms Thesis.generalGraphHilbertUpperInput
+#print axioms Thesis.generalGraphWorstCase_uniform_upper
+#print axioms Thesis.generalGraphWorstCase_log_upper
+#print axioms Thesis.unrestrictedNativeWorstCase_log_upper
+#print axioms Thesis.generalGraphWorstCase_isTheta
+#print axioms Thesis.hilbert_dist_sq_hasSum
+#print axioms Thesis.scalarGraphPoincare_hilbert
+#print axioms Thesis.graphWalkBall_card_le
+#print axioms Thesis.graph_short_distance_card_le
+#print axioms Thesis.graph_pair_energy_lower_of_degree
+#print axioms Thesis.graph_edge_energy_le_of_degree
+#print axioms Thesis.graph_poincare_distortion_radius_lower
+#print axioms Thesis.poincare_distortion_lower_constant_pos
+#print axioms Thesis.graph_poincare_distortion_log_lower
+#print axioms spectralGap_mgg
+#print axioms Thesis.regularSimpleGraph_degree_le
+#print axioms Thesis.regularSimpleGraph_poincare
+#print axioms Thesis.scalarGraphPoincare_connected
+#print axioms Thesis.mggWitness_poincare
+#print axioms Thesis.mggWitness_connected
+#print axioms Thesis.exists_mggWitness
+#print axioms Thesis.mggPower_distortion_lower
+#print axioms Thesis.dyadic_graph_lower_witness
+#print axioms Thesis.dyadicGraphHilbertLowerInput
+#print axioms Thesis.generalGraphWorstCase_uniform_lower
+#print axioms Thesis.ordinaryLineCharacterization
+#print axioms Thesis.sLineGraph_characterization_proved
+#print axioms Thesis.duallyChordal_distortion_upper
+#print axioms Thesis.nativeComponent_distortion_upper
+#print axioms Thesis.exists_treeRealization
+#print axioms Thesis.worstCaseDistortion_isTheta
+#print axioms Thesis.exists_boundedRank_distortion_lower
+#print axioms Thesis.exists_boundedRank_nativeFamily_lower
+#print axioms Thesis.unrestrictedNativeDistortion_isTheta
+#print axioms Thesis.vertexExample_triangle_failure
+#print axioms Thesis.euclideanDistortion_eq_paperInfimum
+#print axioms Thesis.hasEuclideanDistortion_iff_normalized
+
+/-! Display the universal C3 witness and the reduced headline signatures. -/
+set_option pp.universes true in
+#check @Thesis.treeHilbertBound
+set_option pp.universes true in
+#check @Thesis.treeHilbertEmbeddingInput
+#check @Thesis.duallyChordal_distortion_upper
+#check @Thesis.nativeComponent_distortion_upper
+#check @Thesis.worstCaseDistortion_isTheta
+#check @Thesis.acyclicLineDistortion_main
+#check @Thesis.binaryTree_distortion_depth_lower
+#check @Thesis.binaryTreeHilbertLowerBoundInput
+#check @Thesis.worstCaseDistortion_uniform_bounds
+#check @Thesis.paddedTree_distortion_lower
+#check @Thesis.exists_boundedRank_distortion_lower
+#check @Thesis.exists_boundedRank_nativeFamily_lower
+#check @Thesis.bernoulliSubsetEmbedding_dist_le
+#check @Thesis.bernoulliSubsetEmbedding_hit_avoid_lower
+#check @Thesis.multiscaleSubsetEmbedding_dist_le
+#check @Thesis.multiscaleSubsetEmbedding_gap_sum_lower
+#check @Thesis.bourgainEmbedding_dist_le
+#check @Thesis.bourgainEmbedding_dist_sq_lower
+#check @Thesis.finite_metric_distortion_log_upper
+#check @Thesis.generalGraphHilbertUpperInput
+#check @Thesis.generalGraphWorstCase_uniform_upper
+#check @Thesis.generalGraphWorstCase_log_upper
+#check @Thesis.unrestrictedNativeWorstCase_log_upper
+#check @Thesis.generalGraphWorstCase_isTheta
+#check @Thesis.unrestrictedNativeDistortion_isTheta
+#check @Thesis.scalarGraphPoincare_hilbert
+#check @Thesis.graph_short_distance_card_le
+#check @Thesis.graph_poincare_distortion_radius_lower
+#check @Thesis.graph_poincare_distortion_log_lower
+#check @spectralGap_mgg
+#check @Thesis.regularSimpleGraph_poincare
+#check @Thesis.mggWitness_poincare
+#check @Thesis.exists_mggWitness
+#check @Thesis.mggPower_distortion_lower
+#check @Thesis.dyadicGraphHilbertLowerInput
+#check @Thesis.dyadic_graph_lower_witness
+#check @Thesis.generalGraphWorstCase_uniform_lower

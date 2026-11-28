@@ -1,0 +1,67 @@
+{
+  "repository": "https://github.com/girving/aks",
+  "commit": "c7fb62ed80a4a610f87f34db0082cadbd7c00c9f",
+  "tree": "232fd99b6641aff27a50a4a6d65efd1c0afaabe1",
+  "files": [
+    {
+      "upstream_path": "AKS/Graph/Regular.lean",
+      "upstream_blob_sha1": "e9e48c031eeacb537cdc8b2ea85dc307527455e7",
+      "local_sha256": "aa9c46c108f76306c48108fd54fb9f565f247d9fc7a08e91f87349ccb759a956"
+    },
+    {
+      "upstream_path": "AKS/Graph/Square.lean",
+      "upstream_blob_sha1": "d4744a4347978bcb91ba9cabb0a127ed641a48c4",
+      "local_sha256": "ccf18ba24c1417aead6266fba550cf1b48f9dd9e28b082835e8d2760a99ca162"
+    },
+    {
+      "upstream_path": "AKS/MGG/DFT.lean",
+      "upstream_blob_sha1": "9a0b5cd7318d4612ab3794b0c7d943911747677e",
+      "local_sha256": "fac57a9b214e7fc720d658aafb17a808bbea4468fafdf33943d32e01abafc810"
+    },
+    {
+      "upstream_path": "AKS/MGG/Defs.lean",
+      "upstream_blob_sha1": "45cd5f92e03c1cf7e2800b31b794fa700de27072",
+      "local_sha256": "ca22439c9f3a05772d4f3cbbfead963a3bcabdca5008606deac714dd9c23c2f5"
+    },
+    {
+      "upstream_path": "AKS/MGG/Spectral.lean",
+      "upstream_blob_sha1": "03ff163384a24b33528eb9cc9ad8cd27a12e07bb",
+      "local_sha256": "7ab15d16cbcdb0ef5f4be2ad36403f77d738cb97b890a7bfa11712a69fd7cf50"
+    },
+    {
+      "upstream_path": "AKS/MGG/WalkExpansion.lean",
+      "upstream_blob_sha1": "f9a42ab8ee7e40903021b123db2d171c284b112c",
+      "local_sha256": "74d27aa259a0b5a138101b3e1cedd38f47e072f2623ec9658916c73b63ef89f7"
+    },
+    {
+      "upstream_path": "AKS/MGG/Young.lean",
+      "upstream_blob_sha1": "c1bbdfddbb77650060c95f37b352df0668f18558",
+      "local_sha256": "2f05524ddfe5e607def2b40fb15e9a0eabe389a913acc445b262c82a3ff0935b"
+    },
+    {
+      "upstream_path": "AKS/MGG/YoungAssembly.lean",
+      "upstream_blob_sha1": "68e4401672214ac7f68262e0a6f90ca9d30c5bbb",
+      "local_sha256": "51c62b1b1877e435a8e6b6ebbec391328e1777f594b0af25543d0e47442ea035"
+    },
+    {
+      "upstream_path": "AKS/MGG/YoungDefs.lean",
+      "upstream_blob_sha1": "0737bb2a6b6afc8565b08b50a3a0612b25457217",
+      "local_sha256": "19d93f1618a10a6ab6ce808c8030f6c98cefc1735d7c35164e763218fba6a267"
+    },
+    {
+      "upstream_path": "AKS/Misc/Fin.lean",
+      "upstream_blob_sha1": "1f44b6dca58258e29614b2c19e1048d1e86f274b",
+      "local_sha256": "2e7ecb390b50564357b9405da0a276de28f6abca3b88012dfd62d6f5543d4e0e"
+    },
+    {
+      "upstream_path": "AKS/ZigZag/RVWBound.lean",
+      "upstream_blob_sha1": "553a086b8527680d4a305d4508b5a0f8a9b2aaf3",
+      "local_sha256": "f64efea97f312cac2e7af08418f9686668b60b75c71814d89aa16150a2be66b4"
+    },
+    {
+      "upstream_path": "AKS/ZigZag/RVWInequality.lean",
+      "upstream_blob_sha1": "53211a2ad1bdb768444d985cc74022b9846a4e4a",
+      "local_sha256": "8eb20cd217fb95ed0a7edf417f583a7fb2b81a5bff47948b2ba799c34d3e43bd"
+    }
+  ]
+}
