@@ -1,15 +1,12 @@
 Archive contents (paths relative to project root)
 
-.github/workflows/create-release.yml
 .github/workflows/lean_action_ci.yml
-.github/workflows/update.yml
 .gitignore
 CONTENTS.txt
 LICENSE
 NOTICE
-PAPER_AUDIT.md
 README.md
-THEOREM_INVENTORY.md
+THEOREM_CORRESPONDENCE.md
 ThesisFormalization.lean
 ThesisFormalization/BernoulliSeparationProbability.lean
 ThesisFormalization/BernoulliSubsetEmbeddings.lean

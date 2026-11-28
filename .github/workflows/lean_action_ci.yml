@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 jobs:
   build:
@@ -22,6 +20,5 @@ jobs:
           auto-config: "false"
           build: "false"
           use-mathlib-cache: "true"
-      - name: Build all thesis modules and audit proofs
+      - name: Build all modules and audit transitive axioms
         run: bash scripts/check.sh
-      - uses: leanprover-community/docgen-action@v1
